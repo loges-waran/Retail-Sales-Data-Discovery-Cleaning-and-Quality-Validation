@@ -1,0 +1,2 @@
+# Retail-Sales-Data-Discovery-Cleaning-and-Quality-Validation
+A Data Analytics project focused on discovering, cleaning, and preparing real-world datasets for meaningful analysis. Using Python, Pandas, and Excel, we identify duplicates, handle missing values, standardize data, and improve data quality. This project demonstrates practical data preprocessing, analytical thinking, and data preparation skills.
